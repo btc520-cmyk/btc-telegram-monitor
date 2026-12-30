@@ -1,15 +1,15 @@
 {
   "update_offset": 506247781,
-  "last_collection": "2026-12-29T11:00:09+08:00",
-  "last_daily_push": "2026-12-29",
+  "last_collection": "2026-12-30T11:00:15+08:00",
+  "last_daily_push": "2026-12-30",
   "api_calls": {
-    "Binance": 63,
-    "Alternative.me": 63,
-    "SoSoValue": 63,
-    "DefiLlama": 189,
-    "Coinbase": 63,
-    "CoinGlass": 109,
-    "BGeometrics": 58
+    "Binance": 64,
+    "Alternative.me": 64,
+    "SoSoValue": 64,
+    "DefiLlama": 192,
+    "Coinbase": 64,
+    "CoinGlass": 110,
+    "BGeometrics": 59
   },
-  "runs": 299977
+  "runs": 301156
 }
